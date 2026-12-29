@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://usemuro.my.id/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://usemuro.my.id/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://usemuro.my.id/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usemuro.my.id/" />
+  </url>
+  <url>
+    <loc>https://usemuro.my.id/?lang=en</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://usemuro.my.id/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://usemuro.my.id/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usemuro.my.id/" />
+  </url>
+  <url>
+    <loc>https://usemuro.my.id/coba-gratis</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://usemuro.my.id/coba-gratis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://usemuro.my.id/coba-gratis?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usemuro.my.id/coba-gratis" />
+  </url>
+  <url>
+    <loc>https://usemuro.my.id/coba-gratis?lang=en</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://usemuro.my.id/coba-gratis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://usemuro.my.id/coba-gratis?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usemuro.my.id/coba-gratis" />
+  </url>
+  <url>
+    <loc>https://usemuro.my.id/privasi</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://usemuro.my.id/privasi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://usemuro.my.id/privasi?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usemuro.my.id/privasi" />
+  </url>
+  <url>
+    <loc>https://usemuro.my.id/privasi?lang=en</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://usemuro.my.id/privasi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://usemuro.my.id/privasi?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usemuro.my.id/privasi" />
+  </url>
+  <url>
+    <loc>https://usemuro.my.id/syarat</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://usemuro.my.id/syarat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://usemuro.my.id/syarat?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usemuro.my.id/syarat" />
+  </url>
+  <url>
+    <loc>https://usemuro.my.id/syarat?lang=en</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://usemuro.my.id/syarat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://usemuro.my.id/syarat?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usemuro.my.id/syarat" />
+  </url>
+</urlset>

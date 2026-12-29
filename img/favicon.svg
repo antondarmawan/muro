@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>MURO</title>
+<defs><linearGradient id="neb" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#1B0838"/><stop offset=".32" stop-color="#3D1170"/>
+  <stop offset=".6" stop-color="#7A1F9E"/><stop offset=".84" stop-color="#C93CA8"/>
+  <stop offset="1" stop-color="#FF6FB8"/></linearGradient>
+<radialGradient id="glowA" cx=".2" cy=".15" r=".6"><stop offset="0" stop-color="#8B5CFF" stop-opacity=".7"/><stop offset="1" stop-color="#8B5CFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowB" cx=".85" cy=".9" r=".6"><stop offset="0" stop-color="#FF8AD0" stop-opacity=".6"/><stop offset="1" stop-color="#FF8AD0" stop-opacity="0"/></radialGradient>
+<filter id="pinkglow" x="-30%" y="-60%" width="160%" height="220%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="28" result="b"/>
+  <feFlood flood-color="#FF7FD4" flood-opacity=".75"/><feComposite in2="b" operator="in" result="g"/>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1024" height="1024" rx="230" fill="url(#neb)"/>
+<rect width="1024" height="1024" rx="230" fill="url(#glowA)"/>
+<rect width="1024" height="1024" rx="230" fill="url(#glowB)"/>
+<path d="M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z" transform="translate(809 246) scale(62)" fill="#FFFFFF"/><path d="M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z" transform="translate(205 819) scale(30)" fill="#FFE6F7"/>
+<g fill="#fff" opacity=".8"><circle cx="180" cy="200" r="7"/><circle cx="850" cy="760" r="6"/><circle cx="300" cy="120" r="4"/><circle cx="700" cy="900" r="5"/></g>
+<g filter="url(#pinkglow)"><path d="M66 0V-745H216L495 -375H425L696 -745H846V0H691V-574L753 -560L466 -190H446L169 -560L221 -574V0Z" transform="matrix(0.6564 0 0 0.6564 212.7 777.0)" fill="#fff"/></g>
+</svg>

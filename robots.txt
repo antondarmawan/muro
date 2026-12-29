@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /private/
+Disallow: /data/
+Disallow: /muro.html
+Disallow: /app.js
+
+Sitemap: https://usemuro.my.id/sitemap.xml
